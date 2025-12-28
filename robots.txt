@@ -1,0 +1,10 @@
+
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /inventory
+Disallow: /settings
+Disallow: /reports
+Disallow: /pos
+
+Sitemap: https://putrijayafarma.example.com/sitemap.xml

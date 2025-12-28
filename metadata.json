@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Putri Jaya Farma - Smart Pharmacy Management",
+  "description": "A professional minimalist pharmacy management system with multi-batch inventory, POS, and detailed financial reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
